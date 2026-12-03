@@ -1,0 +1,38 @@
+[
+  {
+    "entity": "jiwoo",
+    "rule": "업무 시간 밖 로그인",
+    "origin": "SaaS 로그인 시나리오 행",
+    "evidence": "02:14 로그인 시도"
+  },
+  {
+    "entity": "jiwoo",
+    "rule": "평소와 다른 IP",
+    "origin": "SaaS 로그인 시나리오 행",
+    "evidence": "평소 IP와 다른 주소에서 로그인 시도"
+  },
+  {
+    "entity": "seoyeon",
+    "rule": "평소와 다른 IP",
+    "origin": "SaaS 로그인 시나리오 행",
+    "evidence": "평소 IP와 다른 주소에서 로그인"
+  },
+  {
+    "entity": "seoyeon",
+    "rule": "대량 다운로드",
+    "origin": "SaaS 파일 활동 시나리오 행",
+    "evidence": "짧은 시간에 파일 5개 이상 다운로드"
+  },
+  {
+    "entity": "198.51.100.90",
+    "rule": "경로 스캔",
+    "origin": "웹 요청 시나리오 행",
+    "evidence": "민감 경로를 연속 요청"
+  },
+  {
+    "entity": "gaeun",
+    "rule": "여러 로그 연결",
+    "origin": "서버·SaaS·웹 시나리오 행의 고정 요약",
+    "evidence": "서로 다른 로그 3종류가 41분 안에 나타남"
+  }
+]
