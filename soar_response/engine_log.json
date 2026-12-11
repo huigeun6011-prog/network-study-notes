@@ -1,0 +1,127 @@
+[
+  {
+    "incident": "INC-401",
+    "entity": "dami",
+    "grade": "high",
+    "playbook": "PB-001",
+    "outcome": "자동 실행",
+    "steps": [
+      {
+        "action": "계정 잠금",
+        "target": "dami",
+        "decision": "자동",
+        "reasons": [
+          "등급 high +2",
+          "합계 2점"
+        ],
+        "executed": true,
+        "before": "잠기지 않음",
+        "after": "잠김",
+        "request": {
+          "id": "INC-401",
+          "incident": "INC-401",
+          "action": "계정 잠금",
+          "target": "dami",
+          "grade": "high",
+          "users_on_ip": 0,
+          "target_count": 1
+        }
+      }
+    ],
+    "ticket": "TCK-1",
+    "error": ""
+  },
+  {
+    "incident": "INC-402",
+    "entity": "hana",
+    "grade": "",
+    "playbook": "없음",
+    "outcome": "실패",
+    "steps": [],
+    "ticket": "",
+    "error": "KeyError: 'grade'"
+  },
+  {
+    "incident": "INC-403",
+    "entity": "198.51.100.45",
+    "grade": "low",
+    "playbook": "PB-003",
+    "outcome": "조치 없음",
+    "steps": [],
+    "ticket": "TCK-2",
+    "error": ""
+  },
+  {
+    "incident": "INC-404",
+    "entity": "203.0.113.80",
+    "grade": "high",
+    "playbook": "PB-003",
+    "outcome": "조치 없음",
+    "steps": [],
+    "ticket": "TCK-3",
+    "error": ""
+  },
+  {
+    "incident": "INC-405",
+    "entity": "192.0.2.41",
+    "grade": "mid",
+    "playbook": "PB-003",
+    "outcome": "조치 없음",
+    "steps": [],
+    "ticket": "TCK-4",
+    "error": ""
+  },
+  {
+    "incident": "INC-406",
+    "entity": "gaeun",
+    "grade": "high",
+    "playbook": "PB-001",
+    "outcome": "승인 대기",
+    "steps": [
+      {
+        "action": "계정 잠금",
+        "target": "gaeun",
+        "decision": "승인 필요",
+        "reasons": [
+          "등급 high +2",
+          "VIP 계정 +3",
+          "합계 5점"
+        ],
+        "executed": false,
+        "before": "",
+        "after": "",
+        "request": {
+          "id": "INC-406",
+          "incident": "INC-406",
+          "action": "계정 잠금",
+          "target": "gaeun",
+          "grade": "high",
+          "users_on_ip": 0,
+          "target_count": 1
+        }
+      }
+    ],
+    "ticket": "TCK-5",
+    "error": ""
+  },
+  {
+    "incident": "INC-407",
+    "entity": "seoyeon",
+    "grade": "mid",
+    "playbook": "PB-002",
+    "outcome": "조치 없음",
+    "steps": [],
+    "ticket": "TCK-6",
+    "error": ""
+  },
+  {
+    "incident": "INC-408",
+    "entity": "jiwoo",
+    "grade": "mid",
+    "playbook": "없음",
+    "outcome": "조치 없음",
+    "steps": [],
+    "ticket": "TCK-7",
+    "error": ""
+  }
+]
