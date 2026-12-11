@@ -4,7 +4,6 @@ title: "대상 계정 수에 따라 승인 결정이 달라지는 이유"
 date: 2026-12-11
 lab: 3
 unit: 4
-published: false
 ---
 
 ## 문제

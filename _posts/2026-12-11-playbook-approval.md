@@ -4,7 +4,6 @@ title: "알림을 한꺼번에 처리할 때 승인 대기를 기록하는 이�
 date: 2026-12-11
 lab: 3
 unit: 1
-published: false
 ---
 
 ## 문제

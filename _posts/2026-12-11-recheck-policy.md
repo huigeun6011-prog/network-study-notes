@@ -4,7 +4,8 @@ title: "저장된 요청으로 승인 결정을 다시 계산하는 이유"
 date: 2026-12-11
 lab: 3
 unit: 5
-published: false
+featured: true
+summary: "승인 게이트를 끈 로그에서 저장된 결정만 믿으면 놓치는 위반을, 저장된 요청으로 정책을 다시 계산해 찾아냈다."
 ---
 
 ## 문제

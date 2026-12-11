@@ -4,7 +4,6 @@ title: "계정을 잠근 뒤에도 열린 세션을 확인하는 이유"
 date: 2026-12-11
 lab: 3
 unit: 2
-published: false
 ---
 
 ## 문제

@@ -4,7 +4,6 @@ title: "자동 조치를 되돌릴 때 기존 잠금을 유지하는 이유"
 date: 2026-12-11
 lab: 3
 unit: 3
-published: false
 ---
 
 ## 문제
