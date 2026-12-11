@@ -1,0 +1,21 @@
+{
+  "locked_users": [
+    "dami"
+  ],
+  "blocked_ips": [],
+  "tickets": [
+    {
+      "id": "TCK-1",
+      "incident": "INC-001",
+      "target": "dami"
+    },
+    {
+      "id": "TCK-2",
+      "incident": "INC-005",
+      "target": "198.51.100.90"
+    }
+  ],
+  "notifications": [
+    "인시던트 INC-005 확인 요청"
+  ]
+}
